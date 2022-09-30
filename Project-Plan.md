@@ -1,2 +1,3 @@
 
-[SP-Gantt-Chart.xlsx](https://github.com/comp195/senior-project-fall-2022-project_apocalypse/files/9679969/SP-Gantt-Chart.xlsx)
+![gantt-chart-sp](https://user-images.githubusercontent.com/101072519/193170941-b8b77cc1-4f1c-4095-9c29-6e50fd2f4728.PNG)
+
