@@ -16,3 +16,7 @@
 * Implementing visual labels for house doors and for forest exploration progression
 * (Optional) Researching/Implementing audio component to the game
 * Senior Project Poster completion
+
+# Challenges
+* Managing visual labels consistently throughout the game (bug free)
+* Changes of sound effects after each event (figuring out when to queue a sound effect change)
