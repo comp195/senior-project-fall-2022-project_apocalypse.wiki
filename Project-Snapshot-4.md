@@ -2,6 +2,11 @@
 ![SP-Project-Plan-SS4](https://user-images.githubusercontent.com/101072519/204111067-9e43fdde-6a3b-4f83-8106-0c4b6c67d41f.PNG)
 ![SP-Project-Plan-SS4-2](https://user-images.githubusercontent.com/101072519/204111068-e3bf1bde-c1ab-40d9-a54c-f0fb7ef204e5.PNG)
 
+# Senior Project Poster Discussion
+* Introduction: brief discussion of game mechanics and inspiration of the game.
+* Implementation: detailed discussion of major game mechanics (interaction, animation, map switching, etc.)
+* Conclusion: summarize game production and experience gained
+
 # Completed Activities
 * Populated levels with new maps and enemies
 * Implemented Hunger/Thirst display
